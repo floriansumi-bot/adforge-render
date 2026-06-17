@@ -1,0 +1,12 @@
+{
+  "name": "adforge-render",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HyperFrames render service for AdForge — turns an HTML/GSAP composition into a frame-accurate MP4.",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": {
+    "hyperframes": "0.6.109"
+  }
+}
